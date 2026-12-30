@@ -58,6 +58,8 @@ Uma aplicação web inteligente em ODC que reúne chamados, histórico, métrica
 - **Feedback visual imediato** ([Figura 4](#figura-4)): notificação de sucesso com o componente **Custom Toast Notification**, do OutSystems Forge.
 - **Leitura facilitada**: a coluna **Resumo** usa truncagem CSS (*ellipsis*), com o texto completo disponível em tooltip.
 
+Implementação no ODC Studio: **fluxo da ação** ([Figura 5](#figura-5)) e **estrutura de dados** ([Figura 6](#figura-6)).
+
 ## 4. Arquitetura Canvas e Estrutura de Dados
 
 A aplicação segue os princípios da Arquitetura Canvas, separando responsabilidades em três camadas:
@@ -92,6 +94,11 @@ erDiagram
     Priority |o--o{ AIAnalysis : sugerida
     Priority ||--o| SLARule : determina
 ```
+
+**Legenda:** `||` exatamente um · `|o` / `o|` zero ou um · `o{` zero ou muitos.
+
+- **`TicketHistory.TicketId`** (1:N): um ticket pode ter vários registros de histórico. A Delete Rule em **Protect** impede excluir um ticket que tenha histórico, preservando a trilha de auditoria.
+- **`SLARule.PriorityId`** (1:0..1): cada prioridade tem no máximo uma regra de SLA. O **índice único** evita regras duplicadas por prioridade.
 
 A estrutura de dados no ODC Studio pode ser vista na [Figura 6](#figura-6).
 
