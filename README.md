@@ -165,7 +165,7 @@ As saídas da IA são registradas em `AIAnalysis` apenas como **sugestões** e n
 
 ### Figura 1: Dashboard executivo
 
-![Dashboard com KPIs, gráficos e tabela de últimos tickets resolvidos](Screenshot%202026-12-30%20194047.png)
+![Dashboard com KPIs, gráficos e tabela de últimos tickets resolvidos](images/dashboard.png)
 
 *KPIs, gráficos por status e prioridade, tendência do tempo de resolução e últimos tickets resolvidos.*
 
@@ -173,7 +173,7 @@ As saídas da IA são registradas em `AIAnalysis` apenas como **sugestões** e n
 
 ### Figura 2: Lista de tickets
 
-![Tela Tickets com busca, filtros e listagem paginada](Screenshot%202026-12-30%20195505.png)
+![Tela Tickets com busca, filtros e listagem paginada](images/lista-de-tickets.png)
 
 *Listagem com busca, filtros, ordenação e paginação.*
 
@@ -181,7 +181,7 @@ As saídas da IA são registradas em `AIAnalysis` apenas como **sugestões** e n
 
 ### Figura 3: Aba Análises de IA
 
-![Aba Análises de IA com categoria, prioridade, resumo e resposta sugeridos](Screenshot%202026-12-30%20191726.png)
+![Aba Análises de IA com categoria, prioridade, resumo e resposta sugeridos](images/analises-de-ia.png)
 
 *Análise com categoria Software, prioridade High, resumo truncado e resposta sugerida.*
 
@@ -189,7 +189,7 @@ As saídas da IA são registradas em `AIAnalysis` apenas como **sugestões** e n
 
 ### Figura 4: Toast de sucesso
 
-![Toast "Análise de IA concluída!" sobre uma lista com três análises do mesmo ticket](Screenshot%202026-12-30%20194610.png)
+![Toast "Análise de IA concluída!" sobre uma lista com três análises do mesmo ticket](images/toast-analise-concluida.png)
 
 *Notificação exibida após a geração, em um ticket com múltiplas análises registradas.*
 
@@ -197,7 +197,7 @@ As saídas da IA são registradas em `AIAnalysis` apenas como **sugestões** e n
 
 ### Figura 5: Fluxo da ação no ODC Studio
 
-![Fluxo com IsGeneratingAI, GenerateAIAnalysis, Refresh, ShowToast e handlers de exceção](Screenshot%202026-12-30%20191655.png)
+![Fluxo com IsGeneratingAI, GenerateAIAnalysis, Refresh, ShowToast e handlers de exceção](images/fluxo-gerar-analise-ia.png)
 
 *Controle de carregamento, chamada à IA, atualização dos dados, toast e tratamento de exceções.*
 
@@ -205,7 +205,7 @@ As saídas da IA são registradas em `AIAnalysis` apenas como **sugestões** e n
 
 ### Figura 6: Estrutura de dados no ODC Studio
 
-![Aba Data do ODC Studio com as entidades e a estrutura AIAnalysisJSON](image.png)
+![Aba Data do ODC Studio com as entidades e a estrutura AIAnalysisJSON](images/estrutura-de-dados-odc.png)
 
 *Entidades da aplicação e estrutura `AIAnalysisJSON`, usada para desserializar a resposta do Gemini.*
 
