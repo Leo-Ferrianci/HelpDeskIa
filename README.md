@@ -6,7 +6,7 @@
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-3.5%20Flash--Lite-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Low-Code](https://img.shields.io/badge/Low--Code-Web%20App-6C4FE0?style=for-the-badge)
 
-[Acessar a aplicação](https://personal-qdqr570b-dev.outsystems.app/HelpDeskAI/) · [Capturas de tela](#7-capturas-de-tela) · [Como testar](#8-como-testar--links)
+[Acessar a aplicação](https://personal-qdqr570b-dev.outsystems.app/HelpDeskAI/) · [Repositório](https://github.com/Leo-Ferrianci/HelpDeskIa) · [Vídeo Pitch](https://youtu.be/LBUQPcNQcqE) · [Capturas de tela](#7-capturas-de-tela) · [Como testar](#8-como-testar--links)
 
 ## Sumário
 
@@ -219,7 +219,8 @@ As saídas da IA são registradas em `AIAnalysis` apenas como **sugestões** e n
 ## 8. Como Testar / Links
 
 - **Aplicação (ODC):** <https://personal-qdqr570b-dev.outsystems.app/HelpDeskAI/>
-- **Vídeo Pitch:** [Inserir link do vídeo pitch]
+- **Repositório / README.md:** <https://github.com/Leo-Ferrianci/HelpDeskIa>
+- **Vídeo Pitch:** <https://youtu.be/LBUQPcNQcqE>
 
 ### Passo a passo
 
